@@ -23,7 +23,7 @@
     "eslint": "10.17.0",
     "prettier": "3.10.3",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "@eslint/js": "^10.0.0",
